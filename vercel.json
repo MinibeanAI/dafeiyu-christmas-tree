@@ -1,0 +1,13 @@
+{
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/api/share",
+      "destination": "https://dafeiyu-christmas-tree.sunxiaodousxd.workers.dev/api/share"
+    },
+    {
+      "source": "/api/share/:id",
+      "destination": "https://dafeiyu-christmas-tree.sunxiaodousxd.workers.dev/api/share/:id"
+    }
+  ]
+}
