@@ -1,0 +1,5 @@
+node_modules/
+.wrangler/
+.DS_Store
+crystal christmas tree 3d model.glb
+*.log

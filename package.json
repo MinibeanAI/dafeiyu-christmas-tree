@@ -1,0 +1,13 @@
+{
+  "name": "dafeiyu-christmas-tree",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "dry-run": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  }
+}
